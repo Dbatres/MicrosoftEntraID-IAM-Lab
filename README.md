@@ -37,6 +37,7 @@ Built a simulated enterprise identity environment for a fictional company, Perfe
 ## Project Documentation
 
 [View All 26 Lab Screenshots](screenshots/README.md)
+[View Simulated Help Desk Tickets](helpdesk-tickets.md)
 
 - User and security group management
 - Role-Based Access Control (RBAC)
