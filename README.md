@@ -33,3 +33,14 @@ Built a simulated enterprise identity environment for a fictional company, Perfe
 - Help Desk troubleshooting
 - Authentication management
 - Security auditing
+
+## Project Documentation
+
+[View All 26 Lab Screenshots](screenshots/README.md)
+
+- User and security group management
+- Role-Based Access Control (RBAC)
+- Password resets and administrative restrictions
+- MFA registration and recovery
+- Employee onboarding and offboarding
+- Audit and sign-in log investigations
