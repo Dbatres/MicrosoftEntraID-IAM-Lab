@@ -4,6 +4,10 @@
 ## Project Overview
 Built a simulated enterprise identity environment for a fictional company, Perfect World, using Microsoft Entra ID to practice Help Desk operations and identity and access management (IAM).
 
+## Architecture Diagram
+
+![Microsoft Entra ID Architecture](diagrams/entra-id-architecture.png)
+
 ## Technologies Used
 - Microsoft Entra ID
 - Microsoft Entra Admin Center
